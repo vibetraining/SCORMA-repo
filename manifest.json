@@ -1,0 +1,1 @@
+{"name":"SCORM Export","id":"scorm-export-plugin","api":"1.0.0","main":"dist/code.js","ui":"dist/ui.html","editorType":["figma"],"networkAccess":{"allowedDomains":["*"]}}
